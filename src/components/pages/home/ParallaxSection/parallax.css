@@ -1,0 +1,82 @@
+:root {
+  --primary-bg: #1a202c;
+  --text-color: #e0e6eb;
+  --section-bg-1: #262823;
+  --section-bg-2: #393a39;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(-- primary-bg);
+  color: var(-- text-color);
+  margin: 0;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.parallax-bg {
+  background-image: url(/images/parallax02.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parallax-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+.parallax-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+}
+
+.parallax-content h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+.content-section {
+  padding: 8rem 2rem;
+  text-align: center;
+}
+.content-section h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+.content-section.light {
+  /* background-color: var(--section-bg-2); */
+  background-color: #bfbed6;
+}
+
+.content-section.dark {
+  background-color: var(--section-bg-1);
+}
+
+.parallax-layer {
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(/images/parallax01.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
